@@ -13,4 +13,7 @@ git checkout -b <branchName>	# Create and Checkout new Branch
 git checkout <branchName>		# Checkout existing branch
 
 git status						# I need some help here! Show me details.
+git log							#
+git merge						#
+git push origin dev
 ```
